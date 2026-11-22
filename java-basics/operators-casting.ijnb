@@ -29,14 +29,7 @@
         }
       },
       "execution_count": 3,
-      "outputs": [
-        {
-          "output_type": "execute_result",
-          "data": {},
-          "metadata": {},
-          "execution_count": 3
-        }
-      ]
+      "outputs": []
     },
     {
       "id": "db5e57fe-9ff1-4ae6-9eee-cf1f44c38434",
@@ -60,14 +53,7 @@
         }
       },
       "execution_count": 4,
-      "outputs": [
-        {
-          "output_type": "execute_result",
-          "data": {},
-          "metadata": {},
-          "execution_count": 4
-        }
-      ]
+      "outputs": []
     },
     {
       "id": "d0d45c7e-f14d-4d8b-954d-ab2100d6d272",
@@ -91,14 +77,7 @@
         }
       },
       "execution_count": 5,
-      "outputs": [
-        {
-          "output_type": "execute_result",
-          "data": {},
-          "metadata": {},
-          "execution_count": 5
-        }
-      ]
+      "outputs": []
     }
   ]
 }
