@@ -79,6 +79,7 @@
       "source": "for(int i=10; i > 5; i--) {\n    System.out.println(i);\n}",
       "metadata": {
         "language": "java",
+        "id": "dc508931-9811-48da-ab36-b69e136c0b4a",
         "executionSummary": {
           "executionOrder": 8,
           "success": true
@@ -111,6 +112,7 @@
       "source": "String[] fruits = {\"Apple\", \"Banana\", \"Cherry\"};\nfor (String fruit : fruits) {\n    System.out.println(fruit);\n}",
       "metadata": {
         "language": "java",
+        "id": "cf32c25a-45bf-4a1b-ad8d-ab052e2dd372",
         "executionSummary": {
           "executionOrder": 9,
           "success": true
@@ -125,27 +127,6 @@
           },
           "metadata": {},
           "execution_count": 9
-        }
-      ]
-    },
-    {
-      "id": "f24a374a-75e3-484a-a3da-6b2e160e1cd4",
-      "cell_type": "code",
-      "source": "",
-      "metadata": {
-        "language": "java",
-        "executionSummary": {
-          "executionOrder": 10,
-          "success": true
-        }
-      },
-      "execution_count": 10,
-      "outputs": [
-        {
-          "output_type": "execute_result",
-          "data": {},
-          "metadata": {},
-          "execution_count": 10
         }
       ]
     }

@@ -51,6 +51,7 @@
       "source": "int finalVariable = 2;\n\nswitch (finalVariable) {\n    case 1:\n        System.out.println(\"One\");\n        break;\n    case 2:\n        System.out.println(\"Two\");\n        break;\n    case 3:\n        System.out.println(\"Three\");\n        break;\n    default:\n        System.out.println(\"Other number\");\n}",
       "metadata": {
         "language": "java",
+        "id": "d8c11243-13fb-4465-b239-65e5a452aa09",
         "executionSummary": {
           "executionOrder": 4,
           "success": true
@@ -65,6 +66,38 @@
           },
           "metadata": {},
           "execution_count": 4
+        }
+      ]
+    },
+    {
+      "id": "45f0be5f-e48a-4595-b962-4198db5e30c6",
+      "cell_type": "markdown",
+      "source": "## Enhanced Switch Statements\n",
+      "metadata": {
+        "language": "markdown",
+        "id": "45f0be5f-e48a-4595-b962-4198db5e30c6"
+      }
+    },
+    {
+      "id": "1f48d176-a7a1-49d8-906b-7c8598451ad8",
+      "cell_type": "code",
+      "source": "String day = \"MONDAY\";\n\nswitch (day.toLowerCase()){\n    case \"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\" -> System.out.println(\"Weekday\");\n    case \"saturday\", \"sunday\" -> System.out.println(\"Weekend\");\n    default -> System.out.println(\"Invalid day\");\n}",
+      "metadata": {
+        "language": "java",
+        "executionSummary": {
+          "executionOrder": 1,
+          "success": true
+        }
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "Weekday\n"
+          },
+          "metadata": {},
+          "execution_count": 1
         }
       ]
     }
