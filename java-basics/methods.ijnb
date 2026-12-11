@@ -1,0 +1,168 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 5,
+  "metadata": {
+    "language_info": {
+      "name": "java"
+    }
+  },
+  "cells": [
+    {
+      "id": "cfc142f1-1276-4e9d-9c7a-2f565c30878d",
+      "cell_type": "markdown",
+      "source": "# basic methods",
+      "metadata": {
+        "language": "markdown",
+        "id": "cfc142f1-1276-4e9d-9c7a-2f565c30878d"
+      }
+    },
+    {
+      "id": "83f7b694-5926-43dc-b06a-a0e24706f806",
+      "cell_type": "code",
+      "source": "void printHello() {\n    System.out.println(\"Hello\");\n}\n\nprintHello();\n",
+      "metadata": {
+        "language": "java",
+        "id": "83f7b694-5926-43dc-b06a-a0e24706f806",
+        "executionSummary": {
+          "executionOrder": 1,
+          "success": true
+        }
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "Hello\n"
+          },
+          "metadata": {},
+          "execution_count": 1
+        }
+      ]
+    },
+    {
+      "id": "35a32c62-3e25-4d91-864f-aa91a70e83b6",
+      "cell_type": "markdown",
+      "source": "## parameters and arguments",
+      "metadata": {
+        "language": "markdown",
+        "id": "35a32c62-3e25-4d91-864f-aa91a70e83b6"
+      }
+    },
+    {
+      "id": "101bbc4d-d27b-4222-94ac-3e27abb22e6a",
+      "cell_type": "code",
+      "source": "void sayName(String name) {\n    System.out.println(\"Hello \" + name);\n}\nsayName(\"Abhishek\");",
+      "metadata": {
+        "language": "java",
+        "id": "101bbc4d-d27b-4222-94ac-3e27abb22e6a",
+        "executionSummary": {
+          "executionOrder": 2,
+          "success": true
+        }
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "Hello Abhishek\n"
+          },
+          "metadata": {},
+          "execution_count": 2
+        }
+      ]
+    },
+    {
+      "id": "2e9a2949-0362-4d7c-85a7-d56fc04e6839",
+      "cell_type": "code",
+      "source": "boolean canVote(int age){\n    if(age >= 18){\n        return true;\n    } else {\n        return false;\n    }\n}\n\ncanVote(20);",
+      "metadata": {
+        "language": "java",
+        "id": "2e9a2949-0362-4d7c-85a7-d56fc04e6839",
+        "executionSummary": {
+          "executionOrder": 3,
+          "success": true
+        }
+      },
+      "execution_count": 3,
+      "outputs": []
+    },
+    {
+      "id": "27228543-fa3e-414a-8a84-19221222f125",
+      "cell_type": "markdown",
+      "source": "## Method overloading\n",
+      "metadata": {
+        "language": "markdown",
+        "id": "27228543-fa3e-414a-8a84-19221222f125"
+      }
+    },
+    {
+      "id": "75d2f077-5fdd-4e50-8ef4-cd751bcb5eb0",
+      "cell_type": "code",
+      "source": "static void add(int a, int b){\n    System.out.println(a + b);\n}\n\nstatic void add(int a, int b, int c){\n    System.out.println(a + b + c);\n}\n\nadd(5, 10);\nadd(5, 10, 15);",
+      "metadata": {
+        "language": "java",
+        "id": "75d2f077-5fdd-4e50-8ef4-cd751bcb5eb0",
+        "executionSummary": {
+          "executionOrder": 2,
+          "success": true
+        }
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "15\n30\n"
+          },
+          "metadata": {},
+          "execution_count": 2
+        }
+      ]
+    },
+    {
+      "id": "3f81f150-e684-4556-8b1a-34a9e0968169",
+      "cell_type": "markdown",
+      "source": "## scope of variables",
+      "metadata": {
+        "language": "markdown",
+        "id": "3f81f150-e684-4556-8b1a-34a9e0968169"
+      }
+    },
+    {
+      "id": "7ba16529-c2e1-4bb0-996e-6d18ce1ff36d",
+      "cell_type": "code",
+      "source": "\nint x = 10; \n\nvoid printX() {\n    int x= 5;\n    System.out.println(\"Local x: \" + x); \n}\n\nvoid printGlobalX() {\n    System.out.println(\"Global x: \" + x); \n}\n\nvoid printOtherX() {\n    printX(); \n    printGlobalX(); \n}\n\nprintOtherX();",
+      "metadata": {
+        "language": "java",
+        "id": "7ba16529-c2e1-4bb0-996e-6d18ce1ff36d",
+        "executionSummary": {
+          "executionOrder": 1,
+          "success": true
+        }
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "Local x: 5\nGlobal x: 10\n"
+          },
+          "metadata": {},
+          "execution_count": 1
+        }
+      ]
+    },
+    {
+      "id": "96233ed2-9aac-436d-acf0-ecbc99f7c40f",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "language": "java"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
